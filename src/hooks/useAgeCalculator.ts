@@ -3,7 +3,7 @@ import {
     calculateAge,
     isValidationError,
     type AgeResult,
-    type ValidationError,
+
 } from '../utils/dateUtils';
 
 interface FormState {
